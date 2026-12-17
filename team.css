@@ -1,0 +1,107 @@
+li{
+    list-style-type: none;
+    float: left;
+    border-right-color: #bbb;
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+li a{
+    display: block;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(150, 15, 63);
+}
+li a:hover{
+    background-color: rgb(18, 88, 81);
+}
+.container ul{
+    margin-bottom: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%
+}
+
+body {
+    background-color: #fdf2f5 !important;
+   
+}
+.centerimg{
+    display:block;
+    margin-left:auto;
+    margin-right: auto;
+    width: auto;
+}
+.alysa{
+    border-style:solid;
+    border-width:2px;
+    border-color: rgb(158, 15, 63);
+}
+.emerson{
+    border-style:solid;
+    border-width:2px;
+    border-color: rgb(158, 15, 63);
+}
+
+.monica{
+    border-style:solid;
+    border-width:2px;
+    border-color: rgb(158, 15, 63);
+}
+
+.madison{
+    border-style:solid;
+    border-width:2px;
+    border-color: rgb(158, 15, 63);
+}
+.tealcolor {color:rgb(18,88,81);}
+
+.burgandycolor {color:rgb(158, 15, 63);}
+
+.font {
+    font-size: x-large
+}
+
+.photo-toggle {
+    display: none;
+}
+
+.photo-label {
+    cursor: pointer;
+    display: block;
+    width: 100%;
+}
+
+.person-img, .animal-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.animal-img {
+    display: none;
+}
+
+.photo-toggle:checked + .photo-label .person-img {
+    display: none;
+}
+
+.photo-toggle:checked + .photo-label .animal-img {
+    display: block;
+}
+.project-card {
+    display: flex;
+    align-items: center;     
+    justify-content: center;  
+    min-height: 130px;    
+    background-color:#195e63;
+    border: 3px;
+    padding: 30px;
+    margin: 15px 0;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}

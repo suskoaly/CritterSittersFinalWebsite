@@ -1,0 +1,65 @@
+li{
+    list-style-type: none;
+    float: left;
+    border-right-color:#bbb;
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+li a{
+    display: block;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    background-color:rgb(158, 15, 63);
+}
+li a:hover {
+    background-color: rgb(18,88,81)
+}
+
+.container ul {
+    margin-bottom: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+.centerimg{
+    display:block;
+    margin-left:auto;
+    margin-right: auto;
+    width: auto;
+}
+.painting{
+    border-style:solid;
+    border-width:2px;
+    border-color: rgb(158, 15, 63);
+}
+
+.chemistry{
+    border-style:solid;
+    border-width:2px;
+    border-color: #195e63;
+}
+.tealcolor {color:rgb(18,88,81);}
+
+
+.purple {
+    color:rgb(158, 15, 63);
+}
+
+.font {
+    font-size: x-large
+}
+
+.project-card {
+    display: block;
+    background-color:#195e63;
+    border: 3px;
+    padding: 30px;
+    margin: 15px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
